@@ -70,6 +70,85 @@ window.COMPLAND = {
     }
   ],
 
+
+  /* APPS EN RUST PARA WINDOWS
+     top: posición en el Top 10 (déjalo vacío si no está en el Top). */
+  apps: [
+    { cat: { en: "Chat and social", es: "Comunicación y redes sociales" }, items: [
+      { name: "ZapFast", top: 1, replaces: "WhatsApp", url: "https://github.com/crmne/zapfast/releases/latest",
+        text: { en: "Native WhatsApp client built with Rust and egui.", es: "Cliente nativo de WhatsApp hecho con Rust y egui." } },
+      { name: "Serein", top: 2, replaces: "Discord", url: "https://github.com/renbkna/serein/releases",
+        text: { en: "Lightweight Discord client with a native, GPU-accelerated interface.", es: "Cliente ligero de Discord con interfaz nativa y aceleración por GPU." } },
+      { name: "Quill", top: 3, replaces: "Telegram", url: "https://github.com/shinycake/quill/releases/latest",
+        text: { en: "Alternative Telegram client built with Rust, GPUI and TDLib.", es: "Cliente alternativo de Telegram hecho con Rust, GPUI y TDLib." } } ] },
+    { cat: { en: "File explorers and search", es: "Exploradores y búsqueda de archivos" }, items: [
+      { name: "RustyFiles", top: 4, replaces: { en: "File Explorer", es: "Explorador de Windows" }, url: "https://www.rustyfiles.com/",
+        text: { en: "Tabs, dual pane, file previews and GPU acceleration.", es: "Pestañas, panel doble, vista previa de archivos y aceleración gráfica." } },
+      { name: "Arke", replaces: { en: "File Explorer", es: "Explorador de Windows" }, url: "https://github.com/Koimsurai/Arke/releases/latest",
+        text: { en: "Native explorer built with Rust and GPUI, designed so the window never freezes.", es: "Explorador nativo hecho con Rust y GPUI, pensado para que la ventana nunca se congele." } },
+      { name: "Anything", top: 5, replaces: "Everything", url: "https://github.com/PierrunoYT/Anything/releases",
+        text: { en: "Fast file search. Also listed on GitHub as FindCraft.", es: "Búsqueda rápida de archivos. En GitHub también aparece como FindCraft." } },
+      { name: "Keel", replaces: { en: "File Explorer", es: "Explorador de Windows" }, url: "https://github.com/Runitupshawty/keel/releases",
+        text: { en: "Dual-pane file manager with media previews and built-in search.", es: "Gestor de archivos con panel doble, vista previa multimedia y búsqueda integrada." } } ] },
+    { cat: { en: "Web browsers", es: "Navegadores web" }, note: { en: "Servo is the most interesting technically, but it's still experimental. Tarn and Oya use Rust for the app, not for the whole browser engine.", es: "Servo es el más interesante a nivel técnico, aunque todavía es experimental. Tarn y Oya usan Rust para la aplicación, no para todo el motor." }, items: [
+      { name: "Servo", engine: { en: "its own, in Rust", es: "propio, en Rust" }, url: "https://servo.org/download/",
+        text: { en: "A browser engine written entirely in Rust.", es: "Un motor de navegador escrito por completo en Rust." } },
+      { name: "Tarn", engine: "Chromium", url: "https://tarnbrowser.com/platforms/windows",
+        text: { en: "Privacy browser with tabs in a sidebar and spaces.", es: "Navegador privado con pestañas en barra lateral y espacios." } },
+      { name: "Oya Browser", engine: "WebView2", url: "https://github.com/Jatwaa/oya-browser/releases/latest",
+        text: { en: "Lightweight browser built on Microsoft WebView2.", es: "Navegador ligero sobre Microsoft WebView2." } } ] },
+    { cat: { en: "Music and streaming", es: "Música y streaming" }, note: { en: "Some of these need a Premium account on the service.", es: "Algunas requieren cuenta Premium del servicio." }, items: [
+      { name: "Stream Tube Desktop", top: 6, replaces: "YouTube", url: "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/latest",
+        text: { en: "Desktop YouTube client.", es: "Cliente de YouTube para escritorio." } },
+      { name: "YTM-RS", replaces: "YouTube Music", url: "https://github.com/grapedjuice/ytm-rs/releases",
+        text: { en: "YouTube Music player built in Rust.", es: "Reproductor de YouTube Music hecho en Rust." } },
+      { name: "Spotifast", top: 7, replaces: "Spotify", url: "https://github.com/crmne/spotifast/releases",
+        text: { en: "Native, lightweight Spotify client.", es: "Cliente de Spotify nativo y ligero." } },
+      { name: "Spotifust", replaces: "Spotify", url: "https://github.com/gefydev/spotifust/releases",
+        text: { en: "Another Spotify client written in Rust.", es: "Otro cliente de Spotify escrito en Rust." } },
+      { name: "Psst", replaces: "Spotify", url: "https://github.com/jpochyla/psst/releases",
+        text: { en: "Fast Spotify client with a native GUI.", es: "Cliente rápido de Spotify con interfaz nativa." } },
+      { name: "Towavue", replaces: { en: "Media player", es: "Reproductor multimedia" }, url: "https://github.com/sheetau/towavue/releases",
+        text: { en: "Lightweight media player.", es: "Reproductor multimedia ligero." } } ] },
+    { cat: { en: "Photo, video and screenshots", es: "Fotografía, video y capturas" }, note: { en: "FilmCraft and Cutix are promising, but they don't replace DaVinci Resolve or Premiere Pro yet.", es: "FilmCraft y Cutix prometen, pero todavía no reemplazan a DaVinci Resolve o Premiere Pro." }, items: [
+      { name: "Oculante", top: 9, replaces: { en: "Windows Photos", es: "Fotos de Windows" }, url: "https://github.com/woelper/oculante/releases",
+        text: { en: "Fast image viewer with basic editing.", es: "Visor de imágenes rápido con edición básica." } },
+      { name: "Cutix", replaces: "CapCut", url: "https://github.com/xpepelok/cutix/releases",
+        text: { en: "Video editor built in Rust.", es: "Editor de video hecho en Rust." } },
+      { name: "FilmCraft", replaces: "Premiere Pro", url: "https://github.com/storytold/filmcraft/releases",
+        text: { en: "Video editing project built in Rust.", es: "Proyecto de edición de video hecho en Rust." } },
+      { name: "Rust Screenshot", replaces: "ShareX", url: "https://github.com/dhiorns15/rust-screenshot/releases/latest",
+        text: { en: "Screen capture tool.", es: "Herramienta de captura de pantalla." } },
+      { name: "Clipo", replaces: "Lightshot", url: "https://github.com/0hgawa/Clipo/releases",
+        text: { en: "Quick screenshots of a region.", es: "Capturas rápidas de una zona de la pantalla." } },
+      { name: "Jiffshot", replaces: "Snagit", url: "https://github.com/Devolutions/jiffshot/releases",
+        text: { en: "Screenshot and annotation tool by Devolutions.", es: "Capturas con anotaciones, de Devolutions." } } ] },
+    { cat: { en: "Productivity and documents", es: "Productividad y documentos" }, items: [
+      { name: "Zed", top: 8, replaces: "VS Code", url: "https://zed.dev/download",
+        text: { en: "Very fast code editor.", es: "Editor de código muy rápido." } },
+      { name: "Lapce", replaces: "VS Code", url: "https://lap.dev/lapce/",
+        text: { en: "Lightning-fast code editor written in Rust.", es: "Editor de código rapidísimo escrito en Rust." } },
+      { name: "Ferrite", replaces: "Obsidian / Typora", url: "https://getferrite.dev/",
+        text: { en: "Markdown editor with live preview and diagrams.", es: "Editor de Markdown con vista previa en vivo y diagramas." } },
+      { name: "Folio", replaces: "Acrobat Reader", url: "https://github.com/Dethon/folio/releases",
+        text: { en: "Lightweight PDF reader.", es: "Lector de PDF ligero." } },
+      { name: "PdfCraft", top: 10, replaces: "Adobe Acrobat", url: "https://github.com/storytold/pdfcraft/releases",
+        text: { en: "PDF tools: view, edit and organize.", es: "Herramientas de PDF: ver, editar y organizar." } },
+      { name: "Zorite", replaces: "Notion / Logseq", url: "https://github.com/packetThrower/zorite/releases",
+        text: { en: "Notes and knowledge base.", es: "Notas y base de conocimiento." } } ] },
+    { cat: { en: "System tools", es: "Herramientas del sistema" }, items: [
+      { name: "RustDesk", replaces: "TeamViewer / AnyDesk", url: "https://github.com/rustdesk/rustdesk/releases",
+        text: { en: "Open-source remote desktop.", es: "Escritorio remoto de código abierto." } },
+      { name: "TMOP", replaces: { en: "Task Manager", es: "Administrador de tareas" }, url: "https://github.com/tekikaito/tmop/releases",
+        text: { en: "Lightweight task and process monitor.", es: "Monitor ligero de tareas y procesos." } },
+      { name: "Ferrotop", replaces: "Process Hacker", url: "https://github.com/Freeflite/Ferrotop/releases",
+        text: { en: "Detailed process and system monitor.", es: "Monitor detallado de procesos y del sistema." } },
+      { name: "Alacritty", replaces: "Windows Terminal", url: "https://github.com/alacritty/alacritty/releases",
+        text: { en: "GPU-accelerated terminal.", es: "Terminal acelerada por GPU." } },
+      { name: "WezTerm", replaces: "Windows Terminal", url: "https://wezterm.org/install/windows.html",
+        text: { en: "Powerful, configurable terminal.", es: "Terminal potente y configurable." } } ] }
+  ],
+
   /* NOTICIAS */
   news: [
     { lead: true, tags: ["3DS"], date: { en: "Nov 2, 2026", es: "2 nov 2026" },

@@ -3,7 +3,10 @@
 const D = window.COMPLAND;
 const T = {
   en: {
-    navAria: "Sections", navReviews: "Reviews", navNews: "News", navColl: "Collections", navCal: "Calendar", navWhere: "Where to play",
+    navAria: "Sections", navReviews: "Reviews", navApps: "Rust apps",
+    appsH: "Rust apps for a lighter Windows", appsP: "Alternatives to everyday Windows programs, picked for speed, smoothness and low RAM use. Tap any app to go straight to its official download.", top10H: "My top 10", appsEmpty: "No apps match that search.", replaces: "Replaces", engine: "Engine:", topBadge: "Top", appsN: "apps",
+    appsHow: "<b>Downloading from GitHub:</b> open the link, go to <b>Assets</b> and pick the file for Windows x64, usually .exe, .msi or .zip.",
+    appsWarn: "Being written in Rust doesn't automatically mean less RAM, and unofficial clients for services like Discord or WhatsApp can break their terms of service. These are free community projects: check each one before installing.", navNews: "News", navColl: "Collections", navCal: "Calendar", navWhere: "Where to play",
     h1: "The land of emulation and compilations",
     lede: "Honest reviews of how retro games really run on emulators, tested on a real PC, plus the news and collections that matter. Pick a console on the map.",
     tg: "Join the Telegram channel", search: "Search COMPland", hint: "Tap or hover an island to see its consoles.",
@@ -33,7 +36,10 @@ const T = {
     tags: { Security: "Security", Industry: "Industry", "Multi-system": "Multi-system" }
   },
   es: {
-    navAria: "Secciones", navReviews: "Análisis", navNews: "Noticias", navColl: "Compilaciones", navCal: "Calendario", navWhere: "Dónde jugar",
+    navAria: "Secciones", navReviews: "Análisis", navApps: "Apps en Rust",
+    appsH: "Apps en Rust para un Windows más ligero", appsP: "Alternativas a los programas de todos los días en Windows, elegidas por rendimiento, fluidez y bajo consumo de RAM. Toca cualquier app y te lleva directo a su descarga oficial.", top10H: "Mi top 10", appsEmpty: "Ninguna app coincide con esa búsqueda.", replaces: "Reemplaza a", engine: "Motor:", topBadge: "Top", appsN: "apps",
+    appsHow: "<b>Para descargar desde GitHub:</b> abre el enlace, ve a <b>Assets</b> y elige el archivo para Windows x64, normalmente .exe, .msi o .zip.",
+    appsWarn: "Estar escrito en Rust no garantiza menos consumo de RAM, y los clientes no oficiales de servicios como Discord o WhatsApp pueden ir contra sus términos de uso. Son proyectos gratuitos de la comunidad: revisa cada uno antes de instalarlo.", navNews: "Noticias", navColl: "Compilaciones", navCal: "Calendario", navWhere: "Dónde jugar",
     h1: "La tierra de la emulación y las compilaciones",
     lede: "Análisis honestos de cómo corren de verdad los juegos retro en emuladores, probados en una PC real, más las noticias y colecciones que importan. Elige una consola en el mapa.",
     tg: "Únete al canal de Telegram", search: "Buscar en COMPland", hint: "Toca o pasa el cursor por una isla para ver sus consolas.",
@@ -171,7 +177,25 @@ function renderStatic() {
 
 function art(c, i) { let s = (i + 3) * 99991, r = () => (s = s * 16807 % 2147483647) / 2147483647, o = ""; for (let y = 0; y < 6; y++) for (let x = 0; x < 8; x++) { const v = r(); if (v < .45) o += `<rect x="${x * 10}" y="${y * 10}" width="10" height="10" fill="${v < .2 ? "#0E1A4A" : esc(c.color)}" opacity="${v < .2 ? .35 : 1}"/>`; } return `<svg viewBox="0 0 80 60" preserveAspectRatio="xMidYMid slice"><rect width="80" height="60" fill="#1D47D8"/>${o}</svg>`; }
 
+
+function hostOf(u) { try { const h = new URL(u).hostname.replace(/^www\./, ""); return h === "github.com" ? "GitHub" : h; } catch (e) { return ""; } }
+function renderApps() {
+  const all = D.apps || [];
+  const flat = all.flatMap(c => c.items);
+  const ext = 'target="_blank" rel="noopener"';
+  $("top10").innerHTML = flat.filter(i => i.top).sort((a, b) => a.top - b.top).map(i => `<li><a href="${esc(i.url)}" ${ext}><span class="rk">${i.top}</span><span>${esc(i.name)}<small>${esc(L(i.replaces))}</small></span></a></li>`).join("");
+  let shown = 0;
+  $("appcats").innerHTML = all.map(c => {
+    const items = c.items.filter(i => matchText([i.name, L(i.replaces), L(i.engine), L(i.text), L(c.cat)]));
+    shown += items.length;
+    if (!items.length) return "";
+    return `<div class="appcat"><h3>${esc(L(c.cat))}</h3>${c.note ? `<p class="cnote">${esc(L(c.note))}</p>` : ""}${items.map(i => `<a class="app" href="${esc(i.url)}" ${ext}><b>${esc(i.name)}${i.top ? `<span class="tb">${t("topBadge")} ${i.top}</span>` : ""}</b><span class="rep">${i.engine ? `${t("engine")} ${esc(L(i.engine))}` : `${t("replaces")} ${esc(L(i.replaces))}`}</span><p>${esc(L(i.text))}</p><span class="host">${esc(hostOf(i.url))}</span></a>`).join("")}</div>`;
+  }).join("");
+  $("appsEmpty").style.display = shown ? "none" : "block";
+}
+
 function render() {
+  renderApps();
   const rv = D.reviews.filter(r => (!pick || hit(r.console)) && matchText([r.game, r.console, r.emulator, L(r.take)]));
   $("revs").innerHTML = rv.map(r => {
     const rec = r.recommended || {};
