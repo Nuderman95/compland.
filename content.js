@@ -13,12 +13,12 @@ window.COMPLAND = {
 
   /* Tu PC de pruebas: aparece junto a los análisis. */
   rig: {
-    sample: true, // <- cambia a false cuando pongas tus datos reales
-    cpu: "AMD Ryzen 5 5600",
-    gpu: "NVIDIA GeForce RTX 3060 12 GB",
-    ram: "16 GB DDR4 3200",
-    os: "Windows 11",
-    screen: "1080p · 144 Hz"
+    sample: false, // <- datos reales de la PC de pruebas
+    cpu: "Intel Core i5-12600K",
+    gpu: "NVIDIA GeForce RTX 4070 12 GB",
+    ram: "32 GB",
+    os: "Windows 10",
+    screen: "1440p · 180 Hz"
   },
 
   /* ANÁLISIS / REVIEWS
