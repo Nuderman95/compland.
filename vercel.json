@@ -1,0 +1,85 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install --no-audit --no-fund",
+  "images": {
+    "sizes": [
+      400,
+      800,
+      1440
+    ],
+    "qualities": [
+      76,
+      82,
+      87
+    ],
+    "formats": [
+      "image/webp"
+    ],
+    "minimumCacheTTL": 604800,
+    "remotePatterns": [
+      {
+        "protocol": "https",
+        "hostname": "i0.wp.com",
+        "pathname": "/awesomeclipsgta6.com/wp-content/uploads/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "media.gtaboom.com",
+        "pathname": "/variants/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "alcasthq.com",
+        "pathname": "/wp-content/uploads/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "meowdb.com",
+        "pathname": "/gta6/media/footage/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "space4games.com",
+        "pathname": "/wp-content/uploads/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cdn.shopify.com",
+        "pathname": "/s/files/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cdn.mos.cms.futurecdn.net",
+        "pathname": "/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "wantedkit.com",
+        "pathname": "/img/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "gta6-bulgaria.com",
+        "pathname": "/uploads/**"
+      },
+      {
+        "protocol": "https",
+        "hostname": "gta6-bulgaria.com",
+        "pathname": "/assets/**"
+      }
+    ]
+  },
+  "headers": [
+    {
+      "source": "/images/gta6/secretos/(.*)\\.webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
