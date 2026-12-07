@@ -144,7 +144,7 @@ const T = {
   }
 };
 
-let lang = "en";
+let lang = "es";
 try { const s = localStorage.getItem("compland-lang"); if (s === "es" || s === "en") lang = s; } catch (e) {}
 const t = k => T[lang][k];
 const L = v => (v && typeof v === "object") ? (v[lang] || v.en || "") : (v || "");

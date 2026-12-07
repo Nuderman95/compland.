@@ -1,6 +1,6 @@
 # COMPland
 
-La tierra de la emulación y las compilaciones. Web estática en inglés con botón para español, desplegada en Vercel.
+La tierra de la emulación y las compilaciones. Web estática en español con botón para inglés, desplegada en Vercel.
 
 ## Cómo editar
 
