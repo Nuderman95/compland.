@@ -1,0 +1,11 @@
+{
+  "name": "compland",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build-secret-media.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.34.5"
+  }
+}
