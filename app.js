@@ -3,6 +3,23 @@
 const D = window.COMPLAND;
 const T = {
   en: {
+    g6Flash: "Out now", g6Kick: "Big release · PS5 · Xbox Series X|S",
+    g6H: "GTA VI is here: welcome back to <em>Vice City</em>",
+    g6Deck: "After more than a decade of waiting and two delays, Rockstar finally delivered the most anticipated game of the generation.",
+    g6By: "COMPland newsroom · December 2026 · No spoilers", g6Credit: "Artwork: Rockstar Games official press assets.",
+    g6P1: "Grand Theft Auto VI launched on November 19, 2026 for PlayStation 5 and Xbox Series X|S. It was a rolling launch: the game unlocked at midnight in each region, starting in New Zealand and moving around the globe hour by hour.",
+    g6P2: "The series heads back to the state of Leonida, Rockstar's take on Florida, with Vice City at its heart: neon nights, beaches, swamps full of alligators and a city that never sleeps.",
+    g6CapBeach: "Jason and Lucia, the first duo to lead a GTA story.", g6H3a: "Two leads, one bad idea",
+    g6P3: "For the first time the series has a pair of protagonists. Jason and Lucia are two criminals who get into something bigger than they can handle, and their story kicks off with a job that goes wrong. From there, the bond between them drives everything.",
+    g6P4: "It's a single-player adventure, with no online mode at launch, and it runs at 30 FPS on both consoles.",
+    g6H3b: "And on PC?", g6P5: "There's no date yet. Rockstar has done this before: GTA V took 19 months to reach PC and Red Dead Redemption 2 took 13. We'll keep an eye on it and tell you here as soon as there's official news.",
+    g6FactH: "Fact file", g6FRel: "Release", g6FRelV: "November 19, 2026", g6FPlat: "Platforms", g6FPlatV: "PS5 and Xbox Series X|S. Xbox One through Xbox Cloud Gaming.", g6FDev: "Developer", g6FSet: "Setting", g6FSetV: "Leonida and Vice City", g6FMode: "Mode", g6FModeV: "Single-player, no online at launch", g6FPerf: "Performance", g6FPerfV: "30 FPS on both consoles", g6FPcV: "No official date yet", g6Off: "Official page",
+    g6HowH: "How to play it today",
+    g6S1h: "Pick your console", g6S1p: "PS5, PS5 Pro or Xbox Series X|S. If you have an Xbox One, you can play it in the cloud with Xbox Cloud Gaming.",
+    g6S2h: "Get your copy", g6S2p: "On disc at any game store, or digital on the PlayStation Store or the Microsoft Store.",
+    g6S3h: "Install and update", g6S3p: "Let it download completely and install the latest patch before your first session.",
+    g6S4h: "On PC: wait for the real one", g6S4p: "There's no official PC version. \"Leaked builds\", \"GTA 6 PC downloads\" and console emulators that promise it are piracy and a classic way to sneak malware onto your PC.",
+    g6AltCover: "Grand Theft Auto VI official cover art: a collage of characters, cars, a speedboat, an alligator and the GTA VI logo", g6AltBeach: "Jason and Lucia on a Vice City beach at sunset, with the skyline behind them", g6AltLock: "Jason holding a pistol while Lucia loads a magazine, sitting on a red muscle car", g6AltCal: "A character in a Hawaiian shirt with a drink, sitting on a boat under a highway bridge",
     navAria: "Sections", navReviews: "Reviews", navApps: "Rust apps",
     appsH: "Rust apps for a lighter Windows", appsP: "Alternatives to everyday Windows programs, picked for speed, smoothness and low RAM use. Tap any app to go straight to its official download.", top10H: "My top 10", appsEmpty: "No apps match that search.", replaces: "Replaces", engine: "Engine:", topBadge: "Top", appsN: "apps",
     appsHow: "<b>Downloading from GitHub:</b> open the link, go to <b>Assets</b> and pick the file for Windows x64, usually .exe, .msi or .zip.",
@@ -36,6 +53,23 @@ const T = {
     tags: { Security: "Security", Industry: "Industry", "Multi-system": "Multi-system" }
   },
   es: {
+    g6Flash: "Ya salió", g6Kick: "Gran estreno · PS5 · Xbox Series X|S",
+    g6H: "Ya llegó GTA VI: bienvenidos de vuelta a <em>Vice City</em>",
+    g6Deck: "Después de más de una década de espera y dos retrasos, Rockstar por fin entregó el juego más esperado de la generación.",
+    g6By: "Redacción COMPland · Diciembre 2026 · Sin spoilers", g6Credit: "Arte: material oficial de prensa de Rockstar Games.",
+    g6P1: "Grand Theft Auto VI salió el 19 de noviembre de 2026 en PlayStation 5 y Xbox Series X|S. El lanzamiento fue escalonado: el juego se fue desbloqueando a medianoche en cada región, empezando por Nueva Zelanda y dando la vuelta al mundo hora por hora.",
+    g6P2: "La saga vuelve al estado de Leonida, la versión de Florida al estilo Rockstar, con Vice City como corazón: noches de neón, playas, pantanos llenos de caimanes y una ciudad que nunca duerme.",
+    g6CapBeach: "Jason y Lucía, la primera pareja protagonista en la historia de GTA.", g6H3a: "Dos protagonistas, una mala idea",
+    g6P3: "Por primera vez la saga tiene dos protagonistas. Jason y Lucía son dos criminales que se meten en algo más grande de lo que pueden manejar, y su historia arranca con un golpe que sale mal. A partir de ahí, la relación entre los dos es lo que mueve todo.",
+    g6P4: "Es una aventura para un solo jugador, sin modo online al salir, y corre a 30 FPS en las dos consolas.",
+    g6H3b: "¿Y en PC?", g6P5: "Todavía no hay fecha. Rockstar ya lo hizo antes: GTA V tardó 19 meses en llegar a PC y Red Dead Redemption 2, 13. Vamos a estar atentos y aquí les contamos en cuanto haya noticias oficiales.",
+    g6FactH: "Ficha", g6FRel: "Lanzamiento", g6FRelV: "19 de noviembre de 2026", g6FPlat: "Plataformas", g6FPlatV: "PS5 y Xbox Series X|S. Xbox One mediante Xbox Cloud Gaming.", g6FDev: "Desarrolla", g6FSet: "Escenario", g6FSetV: "Leonida y Vice City", g6FMode: "Modo", g6FModeV: "Un jugador, sin online al salir", g6FPerf: "Rendimiento", g6FPerfV: "30 FPS en las dos consolas", g6FPcV: "Sin fecha oficial todavía", g6Off: "Página oficial",
+    g6HowH: "Cómo jugarlo hoy",
+    g6S1h: "Elige tu consola", g6S1p: "PS5, PS5 Pro o Xbox Series X|S. Si tienes Xbox One, puedes jugarlo en la nube con Xbox Cloud Gaming.",
+    g6S2h: "Consigue tu copia", g6S2p: "En disco en cualquier tienda de videojuegos, o digital en PlayStation Store o Microsoft Store.",
+    g6S3h: "Instala y actualiza", g6S3p: "Deja que termine de descargar e instala el último parche antes de tu primera partida.",
+    g6S4h: "En PC: espera el oficial", g6S4p: "No existe versión oficial para PC. Las \"builds filtradas\", las \"descargas de GTA 6 para PC\" y los emuladores de consola que lo prometen son piratería y una vía clásica para meterte malware en la PC.",
+    g6AltCover: "Portada oficial de Grand Theft Auto VI: collage de personajes, autos, una lancha, un caimán y el logo de GTA VI", g6AltBeach: "Jason y Lucía en una playa de Vice City al atardecer, con los edificios de fondo", g6AltLock: "Jason con una pistola mientras Lucía carga un cargador, sentada sobre un muscle car rojo", g6AltCal: "Un personaje con camisa hawaiana y una bebida, sentado en un bote bajo un puente",
     navAria: "Secciones", navReviews: "Análisis", navApps: "Apps en Rust",
     appsH: "Apps en Rust para un Windows más ligero", appsP: "Alternativas a los programas de todos los días en Windows, elegidas por rendimiento, fluidez y bajo consumo de RAM. Toca cualquier app y te lleva directo a su descarga oficial.", top10H: "Mi top 10", appsEmpty: "Ninguna app coincide con esa búsqueda.", replaces: "Reemplaza a", engine: "Motor:", topBadge: "Top", appsN: "apps",
     appsHow: "<b>Para descargar desde GitHub:</b> abre el enlace, ve a <b>Assets</b> y elige el archivo para Windows x64, normalmente .exe, .msi o .zip.",
@@ -163,6 +197,7 @@ function renderStatic() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach(e => { e.textContent = t(e.dataset.i18n); });
   document.querySelectorAll("[data-i18n-html]").forEach(e => { e.innerHTML = t(e.dataset.i18nHtml); });
+  document.querySelectorAll("[data-i18n-alt]").forEach(e => { e.alt = t(e.dataset.i18nAlt); });
   document.querySelectorAll("[data-i18n-aria]").forEach(e => { e.setAttribute("aria-label", t(e.dataset.i18nAria)); });
   $("lang").textContent = t("langBtn"); $("lang").setAttribute("aria-label", t("langAria"));
   document.title = "COMPland";

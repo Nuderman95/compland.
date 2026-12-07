@@ -198,6 +198,42 @@ footer .brand{color:#fff;margin-bottom:10px}
 .apps .empty{border-color:#fff}
 @media(max-width:1000px){.top10 ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.top10 ol{grid-template-columns:minmax(0,1fr)}.app .rep{grid-column:1/-1;justify-self:start}}
+
+.g6{background:var(--paper);border-bottom:3px solid var(--deep)}
+.g6 .kick{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px;font-weight:700;font-size:14px}
+.g6 .flash{font-family:Bungee,sans-serif;font-size:14px;background:var(--pin);color:#fff;border:3px solid var(--deep);border-radius:8px;padding:3px 10px;box-shadow:0 3px 0 var(--deep)}
+.g6 h2{font-size:clamp(34px,6vw,76px);line-height:.98;max-width:16ch}
+.g6 h2 em{font-style:normal;color:var(--sea)}
+.g6 .deck{font-size:clamp(18px,1.8vw,22px);max-width:40em;margin-top:14px;color:#3A4675}
+.g6 .by{margin-top:14px;font-size:14px;font-weight:700;color:#4A557F}
+.g6 .heroimg{margin:26px 0 0;border:3px solid var(--deep);border-radius:16px;overflow:hidden;box-shadow:0 8px 0 var(--deep);aspect-ratio:16/9;background:var(--mist)}
+.g6 .heroimg img{width:100%;height:100%;object-fit:cover;display:block}
+.g6 .cap{font-size:13px;color:#4A557F;margin-top:12px}
+.g6 .body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;margin-top:40px;align-items:start}
+.g6 article p{font-size:18px;line-height:1.65;margin-bottom:18px;max-width:40em}
+.g6 article p.first::first-letter{font-family:Bungee,sans-serif;float:left;font-size:64px;line-height:.9;margin:6px 10px 0 0;color:var(--pin)}
+.g6 article h3{font-size:24px;margin:30px 0 12px}
+.g6 figure{margin:26px 0;max-width:40em}
+.g6 figure img{width:100%;height:auto;display:block;border:3px solid var(--deep);border-radius:12px;aspect-ratio:16/9;object-fit:cover}
+.g6 figcaption{font-size:13px;color:#4A557F;margin-top:8px}
+.g6 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:40em}.g6 .pair figure{margin:0}.g6 .pair img{aspect-ratio:4/3;object-position:30% 50%}
+.g6 .fact{background:var(--deep);color:#fff;border-radius:14px;padding:22px;position:sticky;top:96px}
+.g6 .fact h3{color:var(--sand);font-size:22px;margin-bottom:12px}
+.g6 .fact dl{margin:0;display:grid;gap:12px}
+.g6 .fact dt{font-size:13px;font-weight:700;color:var(--sand);text-transform:uppercase;letter-spacing:.04em}
+.g6 .fact dd{margin:2px 0 0;font-size:16px}
+.g6 .fact .btn{margin-top:20px}
+.g6 .howh{margin-top:48px}
+.g6 .steps{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:st}
+.g6 .steps li{counter-increment:st;border:3px solid var(--deep);border-radius:14px;padding:18px;background:#fff;box-shadow:0 6px 0 var(--deep);display:flex;flex-direction:column;gap:8px}
+.g6 .steps li::before{content:counter(st);font-family:Bungee,sans-serif;font-size:22px;width:44px;height:44px;display:grid;place-items:center;background:var(--sand);border:3px solid var(--deep);border-radius:10px}
+.g6 .steps li.pc{background:var(--mist)}
+.g6 .steps li.pc::before{background:var(--pin);color:#fff}
+.g6 .steps h4{margin:0;font-family:Bungee,sans-serif;font-weight:400;font-size:18px;line-height:1.15}
+.g6 .steps p{font-size:15px}
+@media(max-width:1000px){.g6 .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.g6 .body{grid-template-columns:minmax(0,1fr)}.g6 .fact{position:static}}
+@media(max-width:600px){.g6 .steps,.g6 .pair{grid-template-columns:minmax(0,1fr)}.g6 .heroimg{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
@@ -219,7 +255,7 @@ footer .brand{color:#fff;margin-bottom:10px}
 <div class="in">
 <a class="brand" href="#inicio" aria-label="COMPland"><svg><use href="#mk"/></svg><span>COMP<b>LAND</b></span></a>
 <nav aria-label="Sections" data-i18n-aria="navAria">
-<a href="#reviews" data-i18n="navReviews">Reviews</a><a href="#apps" data-i18n="navApps">Rust apps</a><a href="#news" data-i18n="navNews">News</a><a href="#collections" data-i18n="navColl">Collections</a><a href="#where" data-i18n="navWhere">Where to play</a>
+<a href="#gta6">GTA VI</a><a href="#reviews" data-i18n="navReviews">Reviews</a><a href="#apps" data-i18n="navApps">Rust apps</a><a href="#news" data-i18n="navNews">News</a><a href="#collections" data-i18n="navColl">Collections</a><a href="#where" data-i18n="navWhere">Where to play</a>
 <a href="#" data-tg hidden data-i18n="tgShort">Telegram</a>
 <button class="lang" id="lang" type="button">ES</button>
 </nav>
@@ -246,6 +282,53 @@ footer .brand{color:#fff;margin-bottom:10px}
 <div class="map" id="map"><svg id="world" viewBox="0 0 1200 460" preserveAspectRatio="none" aria-hidden="true"></svg></div>
 </div>
 <p class="hint" data-i18n="hint">Tap or hover an island to see its consoles.</p>
+</section>
+
+<section class="band g6" id="gta6" aria-labelledby="g6-t">
+<div class="in">
+<div class="kick"><span class="flash" data-i18n="g6Flash">Out now</span><span data-i18n="g6Kick">Big release · PS5 · Xbox Series X|S</span></div>
+<h2 id="g6-t" data-i18n-html="g6H">GTA VI is here: welcome back to <em>Vice City</em></h2>
+<p class="deck" data-i18n="g6Deck">After more than a decade of waiting and two delays, Rockstar finally delivered the most anticipated game of the generation.</p>
+<p class="by" data-i18n="g6By">COMPland newsroom · December 2026 · No spoilers</p>
+<div class="heroimg"><img src="/img/gta6/cover-1600.webp" srcset="/img/gta6/cover-900.webp 900w, /img/gta6/cover-1600.webp 1600w" sizes="(max-width:1240px) 92vw, 1240px" width="1600" height="900" alt="Grand Theft Auto VI official cover art: a collage of characters, cars, a speedboat, an alligator and the GTA VI logo" data-i18n-alt="g6AltCover"></div>
+<p class="cap" data-i18n="g6Credit">Artwork: Rockstar Games official press assets.</p>
+<div class="body">
+<article>
+<p class="first" data-i18n="g6P1">Grand Theft Auto VI launched on November 19, 2026 for PlayStation 5 and Xbox Series X|S. It was a rolling launch: the game unlocked at midnight in each region, starting in New Zealand and moving around the globe hour by hour.</p>
+<p data-i18n="g6P2">The series heads back to the state of Leonida, Rockstar's take on Florida, with Vice City at its heart: neon nights, beaches, swamps full of alligators and a city that never sleeps.</p>
+<figure><img src="/img/gta6/beach-900.webp" srcset="/img/gta6/beach-900.webp 900w, /img/gta6/beach-1600.webp 1600w" sizes="(max-width:900px) 92vw, 640px" width="900" height="506" loading="lazy" alt="Jason and Lucia on a Vice City beach at sunset, with the skyline behind them" data-i18n-alt="g6AltBeach"><figcaption data-i18n="g6CapBeach">Jason and Lucia, the first duo to lead a GTA story.</figcaption></figure>
+<h3 data-i18n="g6H3a">Two leads, one bad idea</h3>
+<p data-i18n="g6P3">For the first time the series has a pair of protagonists. Jason and Lucia are two criminals who get into something bigger than they can handle, and their story kicks off with a job that goes wrong. From there, the bond between them drives everything.</p>
+<p data-i18n="g6P4">It's a single-player adventure, with no online mode at launch, and it runs at 30 FPS on both consoles.</p>
+<div class="pair">
+<figure><img src="/img/gta6/lockload-900.webp" width="900" height="506" loading="lazy" alt="Jason holding a pistol while Lucia loads a magazine, sitting on a red muscle car" data-i18n-alt="g6AltLock"></figure>
+<figure><img src="/img/gta6/cal-900.webp" width="900" height="506" loading="lazy" alt="A character in a Hawaiian shirt with a drink, sitting on a boat under a highway bridge" data-i18n-alt="g6AltCal"></figure>
+</div>
+<h3 data-i18n="g6H3b">And on PC?</h3>
+<p data-i18n="g6P5">There's no date yet. Rockstar has done this before: GTA V took 19 months to reach PC and Red Dead Redemption 2 took 13. We'll keep an eye on it and tell you here as soon as there's official news.</p>
+</article>
+<aside class="fact" aria-labelledby="g6-f">
+<h3 id="g6-f" data-i18n="g6FactH">Fact file</h3>
+<dl>
+<div><dt data-i18n="g6FRel">Release</dt><dd data-i18n="g6FRelV">November 19, 2026</dd></div>
+<div><dt data-i18n="g6FPlat">Platforms</dt><dd data-i18n="g6FPlatV">PS5 and Xbox Series X|S. Xbox One through Xbox Cloud Gaming.</dd></div>
+<div><dt data-i18n="g6FDev">Developer</dt><dd>Rockstar Games</dd></div>
+<div><dt data-i18n="g6FSet">Setting</dt><dd data-i18n="g6FSetV">Leonida and Vice City</dd></div>
+<div><dt data-i18n="g6FMode">Mode</dt><dd data-i18n="g6FModeV">Single-player, no online at launch</dd></div>
+<div><dt data-i18n="g6FPerf">Performance</dt><dd data-i18n="g6FPerfV">30 FPS on both consoles</dd></div>
+<div><dt>PC</dt><dd data-i18n="g6FPcV">No official date yet</dd></div>
+</dl>
+<a class="btn" href="https://www.rockstargames.com/VI" rel="noopener" data-i18n="g6Off">Official page</a>
+</aside>
+</div>
+<h3 class="howh" style="font-size:clamp(24px,2.8vw,34px)" data-i18n="g6HowH">How to play it today</h3>
+<ol class="steps">
+<li><h4 data-i18n="g6S1h">Pick your console</h4><p data-i18n="g6S1p">PS5, PS5 Pro or Xbox Series X|S. If you have an Xbox One, you can play it in the cloud with Xbox Cloud Gaming.</p></li>
+<li><h4 data-i18n="g6S2h">Get your copy</h4><p data-i18n="g6S2p">On disc at any game store, or digital on the PlayStation Store or the Microsoft Store.</p></li>
+<li><h4 data-i18n="g6S3h">Install and update</h4><p data-i18n="g6S3p">Let it download completely and install the latest patch before your first session.</p></li>
+<li class="pc"><h4 data-i18n="g6S4h">On PC: wait for the real one</h4><p data-i18n="g6S4p">There's no official PC version. "Leaked builds", "GTA 6 PC downloads" and console emulators that promise it are piracy and a classic way to sneak malware onto your PC.</p></li>
+</ol>
+</div>
 </section>
 
 <section class="band" id="reviews">
